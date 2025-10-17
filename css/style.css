@@ -1,0 +1,383 @@
+/* --- HIDE SCROLLBAR --- */
+body {
+  overflow-y: scroll; 
+}
+
+::-webkit-scrollbar {
+  width: 0px; 
+}
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+}
+.p1{
+    text-align: center;
+    color: white;
+}
+
+/* --- NAVBAR STYLING --- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7); /* dark with transparency */
+  backdrop-filter: blur(6px); /* glass effect */
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo Style */
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #00ffcc; /* neon teal for tech look */
+  letter-spacing: 1px;
+}
+
+/* Nav Links */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+  background-color: rgba(0, 255, 204, 0.2); /* light teal glow */
+  color: #00ffcc;
+  transform: translateX(3px);
+}
+
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+}
+/* --- HOME PAGE STYLING --- */
+.home {
+  text-align: center;
+  margin-top: 10px;
+  padding: 40px;
+}
+
+.home h1 {
+  font-size: 2.5rem;
+  color: #00ffcc;
+  margin-bottom: 20px;
+}
+
+.home p {
+  font-size: 1.1rem;
+  color: #ddd;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.post-links a {
+  display: inline-block;
+  color: #00ffcc;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 8px 0;
+  transition: 0.3s;
+}
+
+.post-links a:hover {
+  color: #fff;
+  background-color: rgba(0, 255, 204, 0.15);
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+/* --- Blog page STYLING --- */
+
+.blog {
+  text-align: center;
+  margin-top: 10px;
+  padding: 40px;
+}
+
+.blog h1 {
+  color: #00ffcc;
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+.blog p {
+  color: #ccc;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.posts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.post {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  width: 320px;
+  padding: 20px;
+  transition: 0.4s;
+  text-align: left;
+}
+
+.post img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;   /* keeps all images equal size */
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.post h2 {
+  color: #00ffcc;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.post p {
+  color: #ddd;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.post a {
+  color: #00ffcc;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 10px;
+  transition: 0.3s;
+
+}
+
+/* Hover effect */
+.post:hover {
+  background: rgba(0, 255, 204, 0.1);
+  transform: translateY(-6px);
+}
+.post a:hover {
+  color: #c63d3d;
+}
+
+
+/* --- ABOUT PAGE --- */
+.about {
+  max-width: 800px;
+  margin: 10px auto;
+  text-align: center;
+  padding: 30px;
+}
+
+.about h1 {
+  color: #00ffcc;
+  font-size: 2.2rem;
+}
+
+.about p {
+  color: #ddd;
+  line-height: 1.8;
+  font-size: 1.05rem;
+
+}
+
+/* --- FOOTER --- */
+footer {
+  background: rgba(0, 0, 0, 0.8);
+  color: #ccc;
+  text-align: center;
+  padding: 2px 10px;
+  backdrop-filter: blur(6px);
+}
+/* --- CONTACT SECTION --- */
+.contact-section {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,255,204,0.2);
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.contact-section h1 {
+  font-size: 2rem;
+  color: #00ffcc;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contact-form label {
+  color: #ddd;
+  font-weight: 500;
+  margin: 10px 0 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid rgba(0,255,204,0.4);
+  border-radius: 8px;
+  background: rgba(255,255,255,0.05);
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #00ffcc;
+  box-shadow: 0 0 10px rgba(0,255,204,0.3);
+}
+
+.contact-form button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #00ffcc;
+  color: #000;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #00ccaa;
+  transform: scale(1.05);
+}
+
+/* --- RESPONSIVE DESIGN --- */
+
+/* Tablets and smaller laptops (max 1024px) */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .blog-posts {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .blog-post {
+    width: 45%;
+  }
+
+  .about-container {
+    gap: 30px;
+  }
+}
+
+/* Tablets (max 768px) */
+@media (max-width: 768px) {
+  nav ul {
+    gap: 20px;
+  }
+
+  .logo {
+    font-size: 1.6rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  .blog-posts {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .blog-post {
+    width: 90%;
+  }
+
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-container img {
+    width: 200px;
+    margin-bottom: 15px;
+  }
+
+  .contact-section {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+  }
+
+  footer {
+    padding: 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Phones (max 480px) */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+
+  .blog-post img {
+    height: 160px;
+  }
+
+  .blog-post {
+    width: 95%;
+  }
+
+  footer {
+    font-size: 0.8rem;
+  }
+}
+
+
+
+
+
